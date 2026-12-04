@@ -1,0 +1,73 @@
+/* CustomGPT lander: Meta Pixel events on CTA clicks + Systeme email capture.
+   Defensive: bootstraps the Meta Pixel only if the site-wide base hasn't loaded,
+   then uses trackSingle so events always target the correct pixel without double-init. */
+(function () {
+  var PIXEL_ID = '1259313625969262';
+
+  // 1) Ensure fbq exists. If the site-wide base already loaded it, this is a no-op.
+  if (!window.fbq) {
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = [];
+      t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s)
+    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+  }
+  // Always initialize OUR campaign pixel, even when a site-wide base pixel (e.g. 973...) already
+  // booted fbq. trackSingle to an un-init'd pixel sends nothing, so this init is REQUIRED for the
+  // Lead/ViewContent events to register on the campaign pixel.
+  try { fbq('init', PIXEL_ID); fbq('trackSingle', PIXEL_ID, 'PageView'); } catch (e) {}
+
+  function fire(eventName, data) {
+    try { if (window.fbq) fbq('trackSingle', PIXEL_ID, eventName, data || {}); } catch (e) {}
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    // 2) Page-level intent signal for retargeting/optimization.
+    fire('ViewContent', { content_name: 'customgpt-lander', content_category: 'affiliate' });
+
+    // 3) Fire a retargetable Lead event on every affiliate CTA / banner click.
+    //    We do NOT preventDefault — the link opens its new tab normally.
+    var ctas = document.querySelectorAll('.cgpt-cta');
+    Array.prototype.forEach.call(ctas, function (el) {
+      el.addEventListener('click', function () {
+        fire('Lead', {
+          content_name: 'customgpt-affiliate-click',
+          content_category: 'affiliate',
+          placement: el.getAttribute('data-cgpt') || 'cta'
+        });
+      });
+    });
+
+    // 4) Email capture -> Systeme via secure server-side REST endpoint.
+    var form = document.getElementById('cgpt-optin');
+    if (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var btn = document.getElementById('cgpt-submit');
+        var msg = document.getElementById('cgpt-msg');
+        var email = (document.getElementById('cgpt-email').value || '').trim();
+        var hp = form.querySelector('[name=website]').value;
+        if (!email || email.indexOf('@') < 1) { msg.textContent = 'Please enter a valid email.'; return; }
+        btn.disabled = true; btn.textContent = 'Sending…'; msg.textContent = '';
+        fetch('/wp-json/pgcustomgpt/v1/optin', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email: email, website: hp })
+        }).then(function (r) { return r.json().catch(function () { return { ok: r.ok }; }); })
+          .then(function (d) {
+            if (d && d.ok) {
+              fire('Lead', { content_name: 'customgpt-checklist', content_category: 'email-capture' });
+              form.style.display = 'none';
+              document.getElementById('cgpt-optin-success').style.display = 'block';
+            } else {
+              btn.disabled = false; btn.textContent = 'Send me the checklist';
+              msg.textContent = 'Something went wrong — please try again.';
+            }
+          }).catch(function () {
+            btn.disabled = false; btn.textContent = 'Send me the checklist';
+            msg.textContent = 'Network error — please try again.';
+          });
+      });
+    }
+  });
+})();
