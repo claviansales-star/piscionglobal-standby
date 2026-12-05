@@ -1,6 +1,6 @@
 {
   "format": "piscion-static-standby-v1",
-  "created_at": "2026-12-04T15:47:20.506764+00:00",
+  "created_at": "2026-12-05T07:06:00.731877+00:00",
   "source": "https://piscionglobal.com",
   "mode": "read-only; forms, accounts, admin, and local checkout disabled",
   "source_urls": 152,
@@ -1079,7 +1079,7 @@
     {
       "path": "100k-token-context-cost-document-agent/index.html",
       "bytes": 165956,
-      "sha256": "82ae847268b75da9fa0df33ef45f4c2cea6061d94b10de98154d89ad61b056f0"
+      "sha256": "77bcf4d1fd526372e6aec2bbb0f0c1e5f74f69c6ec0c636db283a2f26e9ed4cb"
     },
     {
       "path": "404.html",
@@ -1089,12 +1089,12 @@
     {
       "path": "5-spreadsheets-that-replace-a-200-month-saas-stack/index.html",
       "bytes": 149633,
-      "sha256": "c9592cbb9a3e604e5f1d8e696c997c6789e19a7ad0b225610e53fbb1ca173aa6"
+      "sha256": "0b7170c1c3e2f894af0514d8f7eec56d3c71d6be172422b3810133809ac0c6e0"
     },
     {
       "path": "a-simple-systeme-io-page-stack-ai-copy-html-blocks-email-capture-and-follow-up/index.html",
-      "bytes": 152980,
-      "sha256": "42c7f64ff3f761a59f8f2a4ab44baa89b965021edf6356ae65ce021e126e4dd0"
+      "bytes": 152981,
+      "sha256": "67e7a0b469475a5a9df3a95038effc2490643cea701d098fa1b3f83ecdc40abf"
     },
     {
       "path": "about/index.html",
@@ -1108,8 +1108,8 @@
     },
     {
       "path": "agentic-ai-stack-blueprint/index.html",
-      "bytes": 154009,
-      "sha256": "8d9ac8d2dd5a11c508f88a3c65a69adf9eddcf575b65a34547781763c71fed7d"
+      "bytes": 154011,
+      "sha256": "b3479015afc097e9d5ee2dbb2a0349a9d2dd99ca5945bab32d541354bb686323"
     },
     {
       "path": "agentic-ai-systems/index.html",
@@ -1119,147 +1119,147 @@
     {
       "path": "ai-agency-business-model/index.html",
       "bytes": 151859,
-      "sha256": "bf8d352314ea6a2219d4be791b7f73035037a7a778d8b1b5210b2ede8813f367"
+      "sha256": "ade8fb0b12f53a9e6feff499680e70a747723277fe3c0881f7c35d1af668b158"
     },
     {
       "path": "ai-agent-acceptance-criteria-template/index.html",
-      "bytes": 170793,
-      "sha256": "61b68bcb64e6be93153db193b16144fde8ccc18f3253a6b165e6a08f4403f083"
+      "bytes": 170794,
+      "sha256": "3d4866fd62a73fc15a5e97b5203d6c4288c97cf762e5f69e469eb2436374e4a3"
     },
     {
       "path": "ai-agent-build-blueprint-20260828/index.html",
       "bytes": 151288,
-      "sha256": "2201f255ca6715b988d40b8e82488e90ad48f0118bc9a8c5d8af64ce0a62f76a"
+      "sha256": "34f43c47ef4c797a83fe30c12969888413da725d619392e46eaf1ba91c64b975"
     },
     {
       "path": "ai-agent-build-blueprint-fundamentals/index.html",
-      "bytes": 154364,
-      "sha256": "37b662eeb1aff33c3aa2015a7231e5a8492ae3d7fff90d4f292ba09bd5bb7842"
+      "bytes": 154365,
+      "sha256": "0be6ebe2936c85940c2d3cdba534cfdcbe12759954807ac5e5d15a1281d68c35"
     },
     {
       "path": "ai-agent-failure-recovery-plan/index.html",
       "bytes": 174636,
-      "sha256": "b87996535342c6db72712c01298941265617aac578879ad943816722a8a7f2b7"
+      "sha256": "f828b67a1c329792635554eacb186e5f253d1461325ce9e3742f7867bdf5c33b"
     },
     {
       "path": "ai-agent-for-customer-support/index.html",
-      "bytes": 152849,
-      "sha256": "9a07af7f416350a3af8be37a367f264c4c9a8050bc99d76dffbf8fd49edf4681"
+      "bytes": 152850,
+      "sha256": "6ae4254d26e89c71cdda37cf45fb454ec30c0137742e62be5f4ee64a0091fa8e"
     },
     {
       "path": "ai-agent-guardrails-worker-lanes/index.html",
       "bytes": 167885,
-      "sha256": "41242d17bdbb59c01536f6bafc548ea438cdf91b1a4aee6c239e8a11e21aaef1"
+      "sha256": "e3546908a4969d896a8b08f8324a547af7974656016a66858e6a5b5d8a8c00ce"
     },
     {
       "path": "ai-agent-observability/index.html",
-      "bytes": 151250,
-      "sha256": "f6f2bb2eb2a6a75af01dcf52dd5da488fe69f9c097bf72ad77b7291cc4c88f44"
+      "bytes": 151249,
+      "sha256": "1b16a15087fd9c01ea31dac42aca5fb666b08885293417db42bfc72d551d25ee"
     },
     {
       "path": "ai-agent-pipeline-rebuild-vps/index.html",
-      "bytes": 154022,
-      "sha256": "9a3fb51173c4db49fc9b5c26a944e5247abd9d426257155c69873e79a6c61595"
+      "bytes": 154021,
+      "sha256": "b866b7aba5fa3ce14071193b38d0b89eaf2bf085f6dda56a248b037928067eee"
     },
     {
       "path": "ai-agent-stack-small-business-needs/index.html",
-      "bytes": 149943,
-      "sha256": "50cce86f006b92a620b1390d4c77f32c53657be4d409b5ac91cd002d114a7102"
+      "bytes": 149944,
+      "sha256": "673076e8ad4bb812228c25139edbe55c74708e5bf49d8ebc3530892c11040b77"
     },
     {
       "path": "ai-agents-inside-claude-vs-autonomous-agents/index.html",
-      "bytes": 153919,
-      "sha256": "dcb1e9060f5b2935c80efeca79afc08dfa8d66a4e7dda1a15248827893da8465"
+      "bytes": 153918,
+      "sha256": "00408b07e2255597a2486e30f2a6aca70a905f4de87ed42f07653c967032a78b"
     },
     {
       "path": "ai-automation-without-monthly-fees/index.html",
-      "bytes": 147569,
-      "sha256": "51243c10a12b914c61ff317e5f30b7b4390946f6f08798ac7d341183a7405fc7"
+      "bytes": 147568,
+      "sha256": "0c07442e347df1bae2c1c9c9d3ad062afdc9450d372941f0827e06702852f101"
     },
     {
       "path": "ai-content-brief-template/index.html",
-      "bytes": 161786,
-      "sha256": "90faf4d858ef846244762ba94ac2cdf91a6cda029582dd538b7dfac09c2f128b"
+      "bytes": 161787,
+      "sha256": "58385a48ea76be714f67bf924d2a4317212bf8b83f00a0af5f4fc27b352e5c1b"
     },
     {
       "path": "ai-content-business-odds-improve-when-ai-handles-the-grind/index.html",
       "bytes": 152661,
-      "sha256": "99bb1811782c27122773114ac1acb241cbf757e500775241ab48491deae0e3f0"
+      "sha256": "1d57dc34acc2d7a9e02e20107d91c9c706243cd6983d22ef4a1ebb5b0833ca87"
     },
     {
       "path": "ai-content-cost-comparison/index.html",
-      "bytes": 152346,
-      "sha256": "735cea4d0a91b99091dae88e77a04b0494df4f68c2b85fad947b9052eae52c30"
+      "bytes": 152347,
+      "sha256": "87988f8f108d8de4553d73b1d7abb831a5d4cd6cd3c4cfc1ab2f33bbd1140bb2"
     },
     {
       "path": "ai-content-production-speed/index.html",
-      "bytes": 152153,
-      "sha256": "bfe71efae72e847b9f236c1692570836de15cb76b42ac699ec27b817afa5fef8"
+      "bytes": 152152,
+      "sha256": "40e4855e8c20ef406bd0fe5990aacc39a75142b12648672ff2ad38e1df77fbee"
     },
     {
       "path": "ai-in-agriculture-how-it-helps-farmers/index.html",
       "bytes": 175048,
-      "sha256": "f8bd14f55815035e2c95d3d3b6c0acd3a27495030f1c0fe53544eee4ee76e7c7"
+      "sha256": "cd71b84174a74a5d52f5935d6382c1487a563774c222331e0bc23d13866842d8"
     },
     {
       "path": "ai-newsletter-business-model/index.html",
       "bytes": 152944,
-      "sha256": "d07cd6cbaa8853d7afd0e9fdf63a2fd0433112dd17f359190d3d0ce7d8d29f40"
+      "sha256": "4d578a79d05968af3a5c396ce6fe6e9ed3b4a080cb8601ed673841a47382fb3b"
     },
     {
       "path": "ai-operator-business-system-aijentik/index.html",
       "bytes": 148761,
-      "sha256": "9b33c045186d0b8b3e9e4b95c543ebcfe0d8d9ec6267bcb976c3e339d8a80304"
+      "sha256": "986b59461f29be814502cb1730c483e4422748d5c410962143761b6187affeca"
     },
     {
       "path": "ai-prompt-templates-content-creators/index.html",
-      "bytes": 164652,
-      "sha256": "62c143e65445725f9bb8db494bc38a0122d69c412341394f0baf986622478b32"
+      "bytes": 164651,
+      "sha256": "cc16b3ee5624bd59924765d36f84e020c3b6bdcb5ba4f74d6ddfaeed77d5d457"
     },
     {
       "path": "ai-prompts-for-systeme-io-pages/index.html",
       "bytes": 153337,
-      "sha256": "30dd564fca1352ac7718a9a3118c723b48d657df658a7ca34d533900b207852d"
+      "sha256": "db68809be6b4d8527fb188fb995f99fc735c5903db61e6c0a867bb2b60e9c7e5"
     },
     {
       "path": "ai-puffer-wordpress-plugin/index.html",
       "bytes": 150544,
-      "sha256": "3996691faa18afedbd89e0dc8728f3492fbbb9b95e9892897ab06a7fb942b63f"
+      "sha256": "64234b016d0ef4389c145fab5b218a7780eac8f946004c9b6b740b0012ca391e"
     },
     {
       "path": "ai-seo-reality-check/index.html",
       "bytes": 151624,
-      "sha256": "fbb72d7c696e96f520be094437c8f50480f9b692c269b75f839534dcc7a06f40"
+      "sha256": "70239e09ec6690c157bd53ac42cdc13757271d185f84340536d80b844744cbe1"
     },
     {
       "path": "ai-tools-for-revenue-generation/index.html",
       "bytes": 147819,
-      "sha256": "3cad36c38035d5965c2ac1f2fc0812d1a702abc45a5ccd2eef89fc7283d61111"
+      "sha256": "1e7c7f0a3a6bcb3efe60c2032732ac79b37837b1eb16ac1f16d7f74020106319"
     },
     {
       "path": "ai-tools-for-revenue-generation-buyer-finding-workflows/index.html",
       "bytes": 148012,
-      "sha256": "1f19c74d27130c255b0903526fe879b2eecd5074459add699b1743ed1ce91bb8"
+      "sha256": "09687c950e8136083f09f0e6641b9a8e8201b80d423f5d7040cdc29fa09b4135"
     },
     {
       "path": "ai-tools-for-revenue-generation-creator-revenue-stack/index.html",
       "bytes": 148423,
-      "sha256": "d6b4c2f00ba3dacafe7f1dbf5238ae9ed7c8006003f8296e6d05611a2ad33ae7"
+      "sha256": "8ee1d9af72587eb7baa78e86c4a806ffd0daa08e84ac0a91fd0076b9d41428d2"
     },
     {
       "path": "ai-tools-for-revenue-generation-ideas/index.html",
       "bytes": 146583,
-      "sha256": "d45d262e11b9ad8b9c04768c547adcca47662c0183e8a1c52f3679b985bfce88"
+      "sha256": "53dc0aec9278d7462a8de326f7230a54c8b1df498b89190f6d1c4340809c287b"
     },
     {
       "path": "ai-tools-for-revenue-generation-small-business-use-cases/index.html",
-      "bytes": 148206,
-      "sha256": "7285eb8a63055a856396bde29afe61615b9ebfb5334ff2639c9d31bae3021ede"
+      "bytes": 148205,
+      "sha256": "985a9de889358a72cf679cbc98e1113a9f39c9caa7859b897e52138d44ce6676"
     },
     {
       "path": "ai-video-without-a-camera-my-faceless-content-workflow/index.html",
       "bytes": 149240,
-      "sha256": "d16437dfa16d22f7dbb3de8347898db65954476ec802442fda4f82f6ab942c8d"
+      "sha256": "1b87849f9c6875192d33956e97798ee3e4ba673552935f0f6f583084556a3603"
     },
     {
       "path": "articles/index.html",
@@ -1273,73 +1273,73 @@
     },
     {
       "path": "beehiiv-for-solopreneurs-day-to-day/index.html",
-      "bytes": 152590,
-      "sha256": "01845680624bc9360d6342ba4a1437822bcaa5038467f5c5a543141cecd1c316"
+      "bytes": 152588,
+      "sha256": "6ea48a3c72309ece23c3b1f7ed74c262a3183126579dc0875d34c0f9389b5b6b"
     },
     {
       "path": "beehiiv-make-com-automation/index.html",
-      "bytes": 150448,
-      "sha256": "c682c1acbf424811c172ca78d01406279e094b9536265f566353712802489c14"
+      "bytes": 150449,
+      "sha256": "d402f65ad1b5aff85b28cf1166ccedf0e48e334c47a234dda7031c4ad6e7baff"
     },
     {
       "path": "beehiiv-native-automation-without-zapier/index.html",
       "bytes": 166036,
-      "sha256": "33d1204830da31123bf4e91c493315ff9179faa27e8ce06415c277cc09da81d4"
+      "sha256": "debb8c5c4eb42b96daa3c55de5cae940c17bbbec69ea6720a630e48f600ff26f"
     },
     {
       "path": "beehiiv-newsletter-monetization/index.html",
-      "bytes": 152732,
-      "sha256": "aada1744b017967d537ce5c38c0b3050439d7cc4328fa15e386049aded7b8939"
+      "bytes": 152731,
+      "sha256": "4937461346ea45eb2e1c903ede1a522cdef769da6deda3da6468f4647e383668"
     },
     {
       "path": "beehiiv-pricing-worth-it/index.html",
       "bytes": 154902,
-      "sha256": "1274945ab7f2132d04c0a8b02501a5ff4372fa447699598fae480505f5a0091b"
+      "sha256": "4564b53150b0c766bb4be33ec8da4cad45fe8f75cde2a24b51e4b09a8f34409f"
     },
     {
       "path": "beehiiv-referral-program/index.html",
-      "bytes": 153887,
-      "sha256": "dfe2da47076d363059ad5d7f4947547c5e8aa6c3ecfc3cd38ce0d125153e8763"
+      "bytes": 153886,
+      "sha256": "f52283808a880ad4c7a07a2f6dcafd88bf54728beccc068af9cd100d7b6aa22c"
     },
     {
       "path": "beehiiv-review/index.html",
-      "bytes": 151628,
-      "sha256": "2b5bd561defebc79586462bab8d3664a9a009017a515a850ddab2e413ad3de1e"
+      "bytes": 151627,
+      "sha256": "eee669cec3a616806903ea30cea49890ee2818dcdb1bc79b7babf1fb11e5be7a"
     },
     {
       "path": "beehiiv-review-honest-solo-newsletter/index.html",
       "bytes": 151386,
-      "sha256": "e510af515106d9e0e55fbd189cb1b0dce4925d9fd1659dc2396dbe55df8ab798"
+      "sha256": "fbedd130a451e2fecb2752f14119e45a0bdeb68ca702fa15c9681798f96d8ff4"
     },
     {
       "path": "beehiiv-setup-guide-solopreneurs/index.html",
-      "bytes": 152427,
-      "sha256": "d1775b8f7bdeeccea5f9ab2f086734600190caac3b4078dcdf3772a4e301934f"
+      "bytes": 152426,
+      "sha256": "b9f87d40de9c53f61dc7e075f46f9c2f33f2eaf9b934c9f4ff17aadf9431f363"
     },
     {
       "path": "beehiiv-vs-convertkit-mailchimp/index.html",
       "bytes": 152722,
-      "sha256": "266144071a560af22edc34d4166d75ca2073bc236f65f00cd74dbeab4e320e2b"
+      "sha256": "78de4559609f07bf39a5e4df41b1973e5fdac8a9a7d2831b47190f5da49e24cd"
     },
     {
       "path": "beehiiv-vs-kit-convertkit/index.html",
       "bytes": 149340,
-      "sha256": "59ae4764b80af33daa0de53198c6cfbd8d3ffa6f3e283fd42b7b33da81432010"
+      "sha256": "fcd39c3e9a8a28ae85a753a4f626f0c372f56626eb154a7a33d99757608dcd49"
     },
     {
       "path": "beehiiv-vs-mailchimp/index.html",
-      "bytes": 149225,
-      "sha256": "c2c7aaf51d2a0c7c616f25dabed52fba55dd784bcd6bc8a40b437ba8aec1aeb9"
+      "bytes": 149224,
+      "sha256": "5441d6232716e089e945a94f0b573c79d4b32e74033732eb4ce4242c492976d1"
     },
     {
       "path": "beehiiv-vs-substack/index.html",
       "bytes": 148910,
-      "sha256": "dc66695bc3dfe0001bcde04273edc2520e2f08b0858699f2a4ec52b59a4c5911"
+      "sha256": "40b526aef5557fc7bc3698835c7194b7cbd3cea238cb0fe3e522cdd01a33128c"
     },
     {
       "path": "best-ai-agent-framework-2026/index.html",
-      "bytes": 152183,
-      "sha256": "4c8d16383e26d85327eca264726bfce59f36bfad3b78f075e25c621230e87e9d"
+      "bytes": 152182,
+      "sha256": "19401178b771ae29823c5b6ff2e63b588b4a65e1c18c3d6e7402098371553d9c"
     },
     {
       "path": "build/index.html",
@@ -1348,23 +1348,23 @@
     },
     {
       "path": "build-agentic-stack-small-business-client/index.html",
-      "bytes": 151294,
-      "sha256": "546b0e25ed3cb1bdd301eadc75cd768c14e834ae2ee221d3377f915d5583b85a"
+      "bytes": 151293,
+      "sha256": "4d69c54662e7543def2ce2eeaa449ac09d464b918f97e0c388980d00e2d4e58e"
     },
     {
       "path": "build-an-ai-agent-blueprint/index.html",
       "bytes": 153433,
-      "sha256": "ce71ba062c27c26bf9a4c4efe835e7504ea56c54524bdfcff333d42daf01c18b"
+      "sha256": "d801781996d1edb34df8388a8b1980d16d375e3eefbcbcf9faadf506cb8e9af8"
     },
     {
       "path": "build-custom-ai-agent-5-minutes-customgpt-review/index.html",
       "bytes": 150492,
-      "sha256": "e4c549408086cad45a4ad9fc09d5c8bd38762fbfb5f6897f47662a8d5b19f15b"
+      "sha256": "1ea40acdd6bffac0631d0454cd38e9e184dd3a91280b1c1722867915416dec0d"
     },
     {
       "path": "build-your-own-ai-agents/index.html",
       "bytes": 148621,
-      "sha256": "760ff8a087a733d8c66a8736b1b214a88661313f6fcd94947edeb7e82234b956"
+      "sha256": "b7dbc5cd2a5e9fa5ceb6304c655852fed7c261bf2ea849971dfe2feb86f6b9b4"
     },
     {
       "path": "builder-vault/index.html",
@@ -1378,23 +1378,23 @@
     },
     {
       "path": "can-you-start-a-business-with-no-money/index.html",
-      "bytes": 151628,
-      "sha256": "5f574d6cebc8dc9ef2c1ad05e1a41c7cd40a813df08d4e99b49bd4ee5ed9a0ed"
+      "bytes": 151627,
+      "sha256": "2f9082661285721b2d12f200514837038efee709e20ae36d8e640fe3448e27fd"
     },
     {
       "path": "client-communication-templates-freelancers/index.html",
       "bytes": 151868,
-      "sha256": "4308ff4fc9bd917942fce94d0613f866f2ff41dd12bd25efaa697247007f5d21"
+      "sha256": "57a7d459092ed19cd87c4b42544de7102ded6bad6b5be400d04fa01578a49286"
     },
     {
       "path": "codex-cli-openclaw-conflict-isolate-it/index.html",
-      "bytes": 152263,
-      "sha256": "47d1d1294a9a681c04c32b5ff6852529b66f89a7e6685582a7bb0a5fc637e42b"
+      "bytes": 152264,
+      "sha256": "bb140435f02d6c4a07859ee1694811c59baa95ccc9fbbf8185e2c47b471fdb08"
     },
     {
       "path": "complete-freelance-toolkit/index.html",
       "bytes": 154351,
-      "sha256": "754b33b4b5424dfbe341503fdd275dde7a9decd51a10089d13a076b7d42076e2"
+      "sha256": "5894f7c8bbccf2907bb25f6d062f2d9cd29d792dc03bf085ca4ac2954ccd9e3a"
     },
     {
       "path": "contact/index.html",
@@ -1403,18 +1403,18 @@
     },
     {
       "path": "content-pillars-for-freelancers/index.html",
-      "bytes": 171199,
-      "sha256": "201c1dbb273391c95034dc9dc633461cd658213d84d5d49bda362aa2d2b0078b"
+      "bytes": 171200,
+      "sha256": "b39a746f1d771a7d64670bd6305ef88d7e7596be180694dd48a63cdcaf57341a"
     },
     {
       "path": "could-solopreneur-run-ai-agent-agency/index.html",
       "bytes": 150734,
-      "sha256": "05689d915de3c642b6af235e32ca19b7b89e51a74ece7a5c48dd3be0330d0fd4"
+      "sha256": "fe0ee66e38c8c45c1c02a1e885d0a0847ecf28154ba11168150442ab73e46d75"
     },
     {
       "path": "custom-ai-chatbot-builder/index.html",
-      "bytes": 152628,
-      "sha256": "7431b9cbf88c2f77b174d94b98f7dfab11f0f229edc1418d4f6ebc8f6aeb985a"
+      "bytes": 152629,
+      "sha256": "448798ab4b07e64ba83a22b199a7e20b2750057041f67b229c0dbe0ec58cb8c2"
     },
     {
       "path": "customgpt/index.html",
@@ -1423,108 +1423,108 @@
     },
     {
       "path": "customgpt-ai-agent-integration/index.html",
-      "bytes": 153244,
-      "sha256": "bab7a1debbe3b6f98767f893c8ba36775ba2143171a6dfd8d82c375814a079ae"
+      "bytes": 153245,
+      "sha256": "2f14788403845e3904d281cd531a7d660b70f6695dfbbe8eef56f93810d94200"
     },
     {
       "path": "digital-product-launch-checklist-for-beginners/index.html",
       "bytes": 179980,
-      "sha256": "9de123bb968338f5d0c6ec32c6cf54b4abdb97bca5a0c801bf9ee677b2305965"
+      "sha256": "57b47a354b2f52ebe050c19ed24daae0aa373f83e8e3c86ada6b3b0d307d5567"
     },
     {
       "path": "freelance-business-in-a-box-toolkit/index.html",
       "bytes": 154202,
-      "sha256": "ea4b9e975de8b1a49f6269743dfec5f2ab4e14723158b833644065d9256785d6"
+      "sha256": "eff7696455d40657b454881617c05059c5e68e0f94e4c8a055ed37786e40dc03"
     },
     {
       "path": "freelance-client-intake-questionnaire/index.html",
       "bytes": 166851,
-      "sha256": "2d808c616ad22c43169532f4a4ce82b9b83cd4608b9a0351302ffdc6701e03bb"
+      "sha256": "537958b06a2aa764fd4dd745ffcdaddb1c2c8d8977876927bbab72ce17b72a99"
     },
     {
       "path": "freelance-client-kickoff-meeting-agenda/index.html",
-      "bytes": 169887,
-      "sha256": "bf2179f02ec06b547fcc1a98ec19f7df702c0d75d4f599e5a18597bc24fbfc5b"
+      "bytes": 169888,
+      "sha256": "5baff4e3d2ab7b26b2d523387d76d4326f426f78cb2b1fbbf246797d7c12fee9"
     },
     {
       "path": "freelance-client-offboarding-email/index.html",
-      "bytes": 171296,
-      "sha256": "b7cff8bb6f9d5626d106fcaa0b80e854f7f29112eee7a6cd197ae4188b32bcdf"
+      "bytes": 171295,
+      "sha256": "1139b4fed3a0f95f8b7d99e512830844cf4839accf7e0776ac00666c1e0e878f"
     },
     {
       "path": "freelance-client-onboarding-kit-review/index.html",
-      "bytes": 152563,
-      "sha256": "590a8425b6010b25323acfcea166e5598135495e8cd2e593c69c25c02fecb17a"
+      "bytes": 152562,
+      "sha256": "2a6dc4cdf8d3d5b2c72abb9b65c8d146ab3835eddf9df59154b7ca1d663a6df1"
     },
     {
       "path": "freelance-client-welcome-packet/index.html",
-      "bytes": 171801,
-      "sha256": "0f050bcf63d5de51856fe0c38e0228f103dfb534c55b808c7bc3b8b09140931f"
+      "bytes": 171802,
+      "sha256": "53dbf48dce1c2b8bd1fec309d2ce8c9c4e1fe3bc61c294eb284195070d807e9e"
     },
     {
       "path": "freelance-contract-clauses/index.html",
       "bytes": 170218,
-      "sha256": "28e55cbb3df422ddd6034f539de418ddb4c98afcfefe1b451d06731a16625b2c"
+      "sha256": "7585cf6e847776950cc17e311ad5262641646d13f4da6c04efec7d43850d9b47"
     },
     {
       "path": "freelance-pricing-calculator/index.html",
-      "bytes": 166809,
-      "sha256": "5ba195fb6663af56ae02557a92896f2b8efd5e928aaf5c58b91d72cd78a4ec46"
+      "bytes": 166810,
+      "sha256": "392ceb799f8d567b08a570bc4e54451806506fc49ca218c37c895eed695be16c"
     },
     {
       "path": "freelance-project-status-update-email-template/index.html",
       "bytes": 166819,
-      "sha256": "09ac721b0057be11ba91fb49317940bae9e940df04cf5fbac9bc6c6135b0f820"
+      "sha256": "461a0b1ae29540821efe49d4de315c7476cee2a7eb05730fcfe7c62457d94a8a"
     },
     {
       "path": "gohighlevel-api-automation-agent-ready/index.html",
-      "bytes": 149864,
-      "sha256": "1416ea97509f739c520d7209070b8d004a50c1db725f1fafb233191ce724eb57"
+      "bytes": 149863,
+      "sha256": "2825525b5f570e91529d5d4cd07d560f7b510ab20cb0b07f0744698a7b2b76e0"
     },
     {
       "path": "gohighlevel-email-marketing-for-solopreneurs-day-to-day/index.html",
-      "bytes": 151852,
-      "sha256": "751b996d4dfdbec40ddf882e6723eedd4035507143e0beccb1fde7bdcd246a42"
+      "bytes": 151851,
+      "sha256": "a37d28cd70d9b8e2aa3091fb84c2b9cbc5acd00b77f8791296f4b566424506b3"
     },
     {
       "path": "gohighlevel-email-marketing-review/index.html",
       "bytes": 151763,
-      "sha256": "f42c0958f8ae7c46da0a34d20259f3bd63d31140a461605c6dab815c6983ef5b"
+      "sha256": "4ef0a3bf23b76997cc2575a0fe914e8b26c108e2404e10b3f3452e6a5cbcb24f"
     },
     {
       "path": "gohighlevel-email-marketing-setup-guide/index.html",
-      "bytes": 151308,
-      "sha256": "4faee02b40458d5bc5eb791ec3fd98d22b413d899472e2f7bacd280f31e89f66"
+      "bytes": 151309,
+      "sha256": "089fb907400c2aca18068160d655a51513626573e0f8345453678e670cb4f3bf"
     },
     {
       "path": "gohighlevel-lead-generation/index.html",
       "bytes": 155116,
-      "sha256": "1a652b21cd3763aee33b8052642b2af8afe9a19bf18e0fe99342da7247c98d30"
+      "sha256": "469339809f630d85355d3bbe44ca080afdb46283e1e7ec045570e0d4f47d8626"
     },
     {
       "path": "gohighlevel-pricing-worth-it-solo-operator/index.html",
-      "bytes": 153356,
-      "sha256": "d106236a7b5c12c4c2313a9e72eb59d92fdfd857e0580184b75e6a884c0b31c5"
+      "bytes": 153355,
+      "sha256": "07db8fd4b06d1dd58e4bb1bfb813c877bb95a13ffda5dfd1da5e8baf5f0e41ca"
     },
     {
       "path": "gohighlevel-tool-consolidation-agency-stack/index.html",
-      "bytes": 165224,
-      "sha256": "2b6f331a6145fe5af8141518e281a898db7f00155af5fb5cd2686897a5f63adb"
+      "bytes": 165223,
+      "sha256": "b072276d0b179cc129df63d8efcc572c8250e7b71db0151727e02b397fcdd68d"
     },
     {
       "path": "gohighlevel-vs-activecampaign-email-marketing/index.html",
       "bytes": 151886,
-      "sha256": "61a5089ad007fbf4a8d7713ce7f31e69ad487295b75016901bd280a3907a6448"
+      "sha256": "8072190a41676e4a7b1563250446998224e5a35402e87201129f5cef9e3a0caa"
     },
     {
       "path": "gohighlevel-vs-hubspot/index.html",
-      "bytes": 150462,
-      "sha256": "d4808ad588d59b787383c988c34a6da55644922481aa7f9df06bdd1c3b5150e1"
+      "bytes": 150463,
+      "sha256": "c61f93f5eff79c53b32bb845ef148e229f137a2d447a69b9f0cd6370e3598810"
     },
     {
       "path": "gohighlevel-vs-keap/index.html",
       "bytes": 149030,
-      "sha256": "7a807c62cc65b6fd7f5c5a2866334a73ad572945f64d568dd794bb1beef66f05"
+      "sha256": "93b9b61303ac470da3ed7f2be1c459a512f6c0c63d3cc2c3ed7f8d2b8d653236"
     },
     {
       "path": "guides/index.html",
@@ -1534,67 +1534,67 @@
     {
       "path": "hailuo-ai-review/index.html",
       "bytes": 147839,
-      "sha256": "5b0281f87733622e6a21e568495917b8728360176c34cb732c3dbfe84d758f36"
+      "sha256": "d7f2aad420c659b59a3da0e187077b2d69b1200437b00c392c21871e42707612"
     },
     {
       "path": "helium-10-cerebro-vs-magnet/index.html",
-      "bytes": 170140,
-      "sha256": "ebb8cfb964b4b75f1fa3e0a735817934e669b08e47c7461fac4da4936c9a8388"
+      "bytes": 170141,
+      "sha256": "4f044a5bc3b7c9c7391c3ceba42376f995eeaf087bcd97be8aa0125e9a82665d"
     },
     {
       "path": "how-much-does-it-cost-to-start-an-online-business/index.html",
-      "bytes": 152568,
-      "sha256": "547a417290cd49b5cd160fe568feaae5fb4cc2ec0e01666ba1c553eb48e19fc9"
+      "bytes": 152570,
+      "sha256": "e0c9b57932326ada0d51ff6cd99e68448f53452b782a4defff474d13fe3836b2"
     },
     {
       "path": "how-to-build-a-better-systeme-io-landing-page-with-ai-prompts-and-raw-html/index.html",
-      "bytes": 154292,
-      "sha256": "d02cb18af863e6819e3b522a4ae5d491a7fad2fce2cf1464f903c3c81f3724bf"
+      "bytes": 154291,
+      "sha256": "f1f776cbc3af18055cc4ec1bbfa14a86ffe554b681e1d2e202d0f1f498bd4aa7"
     },
     {
       "path": "how-to-check-your-affiliate-ad-copy-for-ftc-compliance-before-meta-flags-it/index.html",
       "bytes": 154944,
-      "sha256": "84e2f3a3ea658b5be203d6e4174c1d7be9cfad21bb4466a9b44676aaa567c528"
+      "sha256": "92ebf6845645f42d827149eee3624ee0a8f17ff1ec1ed937c6edb4cf36a74fa4"
     },
     {
       "path": "how-to-fire-a-freelance-client-professionally/index.html",
       "bytes": 169736,
-      "sha256": "eaaae0216f56f18ce36c2db522180aa914d159889c66aa1765ef172a8fd11ffd"
+      "sha256": "d47ad12410b9388d32ed137a112832593eada8a8459da4a8359b1827e04af83f"
     },
     {
       "path": "how-to-price-first-digital-product/index.html",
-      "bytes": 171271,
-      "sha256": "c0383833bf112d1b01cfd50caef808520e32f45dc7f72ee3e4d87f15c3e62bc7"
+      "bytes": 171270,
+      "sha256": "51fe2f54fffb9f60f6fa32517554ad744dc0ec71ddec180f5d6dd65d9f8f9d85"
     },
     {
       "path": "how-to-sell-first-digital-product/index.html",
-      "bytes": 151121,
-      "sha256": "11ab6f88bfd9bca87c108ffcc0b1457180500b985ab25a19b0fbf2f664eabe66"
+      "bytes": 151120,
+      "sha256": "c7a00aeecd88b50d468d30ae0047badbcc1a0b8c7183fb06266677472b9dfb09"
     },
     {
       "path": "how-to-start-a-lead-gen-business/index.html",
-      "bytes": 155728,
-      "sha256": "2f41fcb7360d6d99524fe90e6b4475386e01fdca0c67143a08ee0f1159fd1c43"
+      "bytes": 155729,
+      "sha256": "acffcb63f39ada4f735fc5395c677297dcfff0e92a8ade65f3193ffbfa92922f"
     },
     {
       "path": "how-to-tell-a-client-a-project-is-delayed/index.html",
       "bytes": 171303,
-      "sha256": "bfb527e9f33fb7bf9d3360a3772b98f4362e381b5e0f74dbd074f981bb031ed1"
+      "sha256": "9c4aa8f9e665af55d7dc2622d33ca7ee32319e3a4f4728591c9f4e7661b809a3"
     },
     {
       "path": "how-to-use-revid-ai-for-youtube-shorts/index.html",
       "bytes": 150698,
-      "sha256": "a84ada87f6535a5c1d8e0181658e3f11ab234f4bb75e3db1568cf86e2baaa2c4"
+      "sha256": "9e0694e1d3086d5fd865f54691c682f2a662b0a46cc13eab5e8f3a499f6dc216"
     },
     {
       "path": "how-to-validate-a-digital-product-idea-before-building/index.html",
-      "bytes": 169692,
-      "sha256": "b8724fa6ef41522ed3f4bf20e0fa03edb9c0802ea012cff1dc59c148a78a6f04"
+      "bytes": 169693,
+      "sha256": "9ea24bcffb69d4c25f28d433918a60f697cd29e0e838282e2e72add18c0196be"
     },
     {
       "path": "hybrid-agentic-stack-blueprint-aijentik/index.html",
-      "bytes": 152505,
-      "sha256": "6188bac1486c5f405dd24b36c95cbdd95c84554d651e3bc5b4811c0d120046c6"
+      "bytes": 152506,
+      "sha256": "d1735c782966dae95b166ce83c30023a8eb3d9aae24493b38aa19e9e67649ca5"
     },
     {
       "path": "index.html",
@@ -1603,33 +1603,33 @@
     },
     {
       "path": "install-openclaw-on-a-linux-vps/index.html",
-      "bytes": 147560,
-      "sha256": "9ee201a7142e8bda8f0b0d348659d18d5f4eb17b748ee7fa9aa99b95b3b874b9"
+      "bytes": 147561,
+      "sha256": "a52b403735660659a3ab961425c48919d5f4e2554e05eb8fa55abe32ea5a2549"
     },
     {
       "path": "is-ai-sustainable-infrastructure-economics-regulation/index.html",
-      "bytes": 144747,
-      "sha256": "75ca280d842628794e7ff3e15adade363e8f40df2aaade966095f85887aa58e6"
+      "bytes": 144748,
+      "sha256": "0ad95297aacd472efbb42bf3ae6d2d8901426aa3dfa0c45d588f0456f1fadc20"
     },
     {
       "path": "late-payment-reminder-email-template-freelancer/index.html",
       "bytes": 167504,
-      "sha256": "2217bed4c88e9208c9bf23055c855c8a288015f4c3ef96fc3b7d1569e9795b6c"
+      "sha256": "fc1a5572f42b77997a505407dd8eaf62c9eaaf03dccaa9405f95df1defcf62ac"
     },
     {
       "path": "lead-gen-agency-software/index.html",
       "bytes": 155646,
-      "sha256": "4814886222ace0dc7f3e97b67372e46feb481e3b7d7d507b37591b10cd10e85e"
+      "sha256": "51b88e7eab582eb79cb7020075faf4623835f77c81565526d76932dff448d0b2"
     },
     {
       "path": "lead-generation-business-for-beginners/index.html",
-      "bytes": 155291,
-      "sha256": "23299c777853c9e655bba0ce39fd28a557e19b7cb8662391fb92817d6a6b5431"
+      "bytes": 155290,
+      "sha256": "e3929e77eb005d8f8938e926b7f0ed8db8d28bc98503201161aa4c92f700e724"
     },
     {
       "path": "lead-generation-business-model/index.html",
-      "bytes": 154700,
-      "sha256": "b4c34e2fc066d2ed68b4f4c9b0804d0563bd02febcc2c919aee17b5883ebf62f"
+      "bytes": 154701,
+      "sha256": "6ea25cbc0bbb49c079bd2289eddab038d9eee246c29d07bf98f9f86f34e3170e"
     },
     {
       "path": "legal/index.html",
@@ -1638,43 +1638,43 @@
     },
     {
       "path": "llm-cost-control-before-ai-agent-system/index.html",
-      "bytes": 158800,
-      "sha256": "0c42e48bb5b9b5fa61757939b87ecdf56b8d2a0022eca89affcba30f36367474"
+      "bytes": 158801,
+      "sha256": "62887f5ebc01117fc5d020692d4169dc931d4739ac70ab2fcd3e42024e1c711f"
     },
     {
       "path": "llm-cost-control-starter-app-20260828/index.html",
-      "bytes": 151395,
-      "sha256": "b301da40aaa858adbc9af2c3e6eed1b349c3ec89bc4e2683f8630db835fdbed7"
+      "bytes": 151396,
+      "sha256": "2616d1e17036388c3d282b643bf6cb785521f1e2026ace0c2dabfda52431c2a2"
     },
     {
       "path": "make-com-affiliate-content-pipeline-automation/index.html",
       "bytes": 150615,
-      "sha256": "8b637c48d4fcc7f87ea836769d006b4a28be76e6709952cdfa8ffa696b914342"
+      "sha256": "fdc0b1257384952efc839363504cb862e02088aaa7a0ec2c02b8ed7c0d489fa4"
     },
     {
       "path": "newsletter-monetization-math-when-free-subscribers-start-paying-you-back/index.html",
-      "bytes": 150762,
-      "sha256": "1b96e733d33c5e47f66d221b354ba5f2badaf4d93f80bc350ff7dffd0536b68f"
+      "bytes": 150763,
+      "sha256": "e50b98d97f0b08ec9657ae04a5f5c4ca0f7309a6135021194e0639159e65afc5"
     },
     {
       "path": "onboard-first-ai-agency-client/index.html",
       "bytes": 149144,
-      "sha256": "e86407fc928c1bdf16d383b96e503959b330baf37c82e0024eb03c3169de3251"
+      "sha256": "2bcb834b2fd610ca0775280b720aae8b357d160ae33fd1ba28133d7ec91897a0"
     },
     {
       "path": "openclaw-agent-setup-checklist/index.html",
       "bytes": 163212,
-      "sha256": "830b0c1003c875b77f98fdfa3574867b31b5b5b9595a1def4bf80c23b21391c5"
+      "sha256": "69399210b06a5e1469653daad3539b9e9df30778ac0f097537ffb0303a061e04"
     },
     {
       "path": "openclaw-autonomy-claude-code-codex/index.html",
       "bytes": 153988,
-      "sha256": "8b21ea41175756b449b597f5a7e83ba4d1ff08ef9e925288a25367c4880796c8"
+      "sha256": "00b1c1dd267c9e8f34f8e169432f1f86e848066aef3f8072cb8c1e21aa1721fa"
     },
     {
       "path": "personal-ai-economy-local-first-strategy/index.html",
       "bytes": 157167,
-      "sha256": "cb008b68c22ea88aa74e130d64c72294c16eed9aca5070564465f1bbc4acbf54"
+      "sha256": "50bdb3444c9904e711c47c3b638e9fa282c9d990ffa3dadef15a88571640de2c"
     },
     {
       "path": "privacy-policy/index.html",
@@ -1684,47 +1684,47 @@
     {
       "path": "real-cost-running-ai-agents-margin-control/index.html",
       "bytes": 149158,
-      "sha256": "385da6ea2d324659f1b81b2ada442dc2e6ea13398a6ddf071476203bef9213a0"
+      "sha256": "8ee3428701f8c382d7d810e1ed300bf4aa7d637688f2ec0e6b9fa0ff83ff5921"
     },
     {
       "path": "revid-ai-alternatives/index.html",
-      "bytes": 153420,
-      "sha256": "b94db61a4bbcb680082a848a6fcc1a8f20d7a1ce156708aa552ad18794e06961"
+      "bytes": 153419,
+      "sha256": "7d0f70a365a1093664082f000dc391b8fc72baff6dcf1e7f2cf3df32334ed337"
     },
     {
       "path": "revid-ai-automation-workflow-short-form-video-pipeline/index.html",
-      "bytes": 151264,
-      "sha256": "dda08366e8abebf0437c24be3e58531a30f2753571d2c8ee616d9f426f4098dd"
+      "bytes": 151266,
+      "sha256": "54616921eee42bb9b9c1dc8dbbfdcfe1153bf617c6f410aa9ef8c40fc2d401d5"
     },
     {
       "path": "revid-ai-music-to-video-make-audio-led-promo-clips/index.html",
-      "bytes": 155532,
-      "sha256": "c0e9ecce6f0d5a98ccc2bcd5f89a46faea5b0c9f87027b0a1e0d37c1c17817c4"
+      "bytes": 155530,
+      "sha256": "83cf0221b37787350bfd86cf69a46c7da07b0a9a05ccdcc242b64af0a79d1357"
     },
     {
       "path": "revid-ai-pricing/index.html",
       "bytes": 150392,
-      "sha256": "daba9e053d1ed26d4fd9231b1d56391b5d69987131f1d71ce227802eb74553f4"
+      "sha256": "9bed9618aa05cef4069f7177f43730514e9382293b1dd1f51502e6a91a84cb43"
     },
     {
       "path": "revid-ai-review/index.html",
       "bytes": 151443,
-      "sha256": "464ba49027ef8306902e75dc1c789556d987d705c5045c67b5c949710973d362"
+      "sha256": "6b1558f766258580f09a153ba7ceb4b14087085b8ffc897238d21cddd870fae9"
     },
     {
       "path": "revid-ai-vs-opus-clip/index.html",
-      "bytes": 151865,
-      "sha256": "fc0c52059d09ac499dd91b58bf64687feaa52edd5570aa0a2e28f876109f033e"
+      "bytes": 151866,
+      "sha256": "cc08a0d828dd9be99ae71e4d40e5171cca010872d3c30b70c7862dfe6682d458"
     },
     {
       "path": "scope-creep-email-template-freelancer/index.html",
       "bytes": 167794,
-      "sha256": "ac50835c2670b10dac213c29b230985740bdf211f6454fa000f270b7f45351c9"
+      "sha256": "de6045b7169f78f987f4fe14a59e350b3013ca95ca88835527268eb519948913"
     },
     {
       "path": "social-media-content-mix-four-week-plan/index.html",
       "bytes": 173491,
-      "sha256": "95dca47f2dd5208b99e01cdc6dfa794f2d126c1e5b62712009c8e89a689f8211"
+      "sha256": "088c4caf3524dff483dc268182c0d233c0941a8e35287230866afb3ce047363a"
     },
     {
       "path": "start-here/index.html",
@@ -1739,37 +1739,37 @@
     {
       "path": "stopped-using-six-tools-moved-to-systeme-io/index.html",
       "bytes": 149291,
-      "sha256": "18586e5f47a14d44df699be90304694a3fdef7fda0b4ab4561f163858ad273bf"
+      "sha256": "53286ee7ce20957696ee664e6874139370e4b4bbf3b5f35955413f2ce7d9c7b0"
     },
     {
       "path": "systeme-io-funnel-page-vs-website/index.html",
-      "bytes": 154093,
-      "sha256": "ff169e0c522817b869952f1027101b7b418c78257347c6b7678f13e712796cfe"
+      "bytes": 154092,
+      "sha256": "0a2a829db1aac05d5e2d4f8434ae3ff7c68a1ff3eaf953c8ee5bd387671f7d64"
     },
     {
       "path": "systeme-io-funnel-setup/index.html",
       "bytes": 152987,
-      "sha256": "3a01bd136886a3df208c8bc7eab0295e6950e4af405007fc9ee1d783b7b78617"
+      "sha256": "f5001827c1c6eeb9e069e674c7517ed1ee0ec05596c006844b85765139ae44ce"
     },
     {
       "path": "systeme-io-funnel-testing-checklist/index.html",
-      "bytes": 156867,
-      "sha256": "8a4d8eabe2d4ed07880f5609be0b1d240e97cb29a3789b3e3190f6d6fd7e5000"
+      "bytes": 156868,
+      "sha256": "2794c5db1a1c5ba6b15995e3bada671d61fb3af07cffcb84bd8dd7b714a27f5c"
     },
     {
       "path": "systeme-io-funnels-guide/index.html",
       "bytes": 151387,
-      "sha256": "0f7766214a46996ca66e8ca36d2dd8d9ff3f767943968fffbac3822909f0a496"
+      "sha256": "448b2a8d401075bd67ab6f58e2c3b33acbaeea668a166c3ed94d567368a6b431"
     },
     {
       "path": "systeme-io-online-store/index.html",
-      "bytes": 148718,
-      "sha256": "5f7b1f303c25793514b3ec3cb038984b8849f6648e2d6bde1c7c3e1e136f6af4"
+      "bytes": 148717,
+      "sha256": "9042536f6badf01348f0fe43808e42b9dc6cb1afbaa578de809fa7aa6d03ed2d"
     },
     {
       "path": "systeme-io-page-stack/index.html",
       "bytes": 153228,
-      "sha256": "beec9c4bd0c8a13f9e71201b7a5396fb7735ecf804ce4ae655b361ae677b2b42"
+      "sha256": "5a4aadafa66ab8c3a6dc8be3f5dc369ea2dec1ccd44eea60b60df3b231e224e4"
     },
     {
       "path": "systeme-io-quickstart/index.html",
@@ -1778,38 +1778,38 @@
     },
     {
       "path": "systeme-io-raw-html-practical-uses-for-solopreneur-funnels/index.html",
-      "bytes": 157591,
-      "sha256": "78f6d4373545d4bad15654da390380aaced508b3defd2d5ec7896991171529dc"
+      "bytes": 157592,
+      "sha256": "0d75db46257884d23782e145555a744f05e80ed81f9ed075ec9961388ac0d2bc"
     },
     {
       "path": "systeme-io-solopreneur-mastery-guide/index.html",
-      "bytes": 168964,
-      "sha256": "668fd1a85ccfdcb6876b0b00fd55864bba755b1b91d4d771d47f05be2c287737"
+      "bytes": 168965,
+      "sha256": "4d657e86337e59b2725e900c6ca77e51987ad15a1d9d4cf584f04420e2260e52"
     },
     {
       "path": "systeme-io-vs-clickfunnels/index.html",
-      "bytes": 149929,
-      "sha256": "99334db907c8f756ffa768732e0f32f42312dadb6269fb9fa2b4ca7eae77e78b"
+      "bytes": 149930,
+      "sha256": "6edde1f7669365fc403ef00d6f052587c2ff998b49595669309239057810e960"
     },
     {
       "path": "systeme-io-vs-kajabi/index.html",
       "bytes": 149751,
-      "sha256": "194e16c90843f5b2a3142d65312011a77e4c34bdccff649e79e83ae275f6f78a"
+      "sha256": "c4db6c422c5fc62c3dd4259f70392303471db10acbe37fd8e04d3258a8b7dadb"
     },
     {
       "path": "systeme-io-vs-kartra/index.html",
       "bytes": 148753,
-      "sha256": "c4cc6cdeff52e3ad80db1ae2e61ea0fc81a7c310a98914d2ef41b4d1cf24af8f"
+      "sha256": "3dc9f473f41da247bfe14e1fcdaf17b198cfbcd3cbceef69cf9b3c5a1305bff9"
     },
     {
       "path": "the-0-to-first-funnel-stack-what-id-build-if-starting-over-today/index.html",
-      "bytes": 150100,
-      "sha256": "36588c0c0f9de28b23f1bf272e75722657bde773a03e1f66535f7ef29dbf3514"
+      "bytes": 150101,
+      "sha256": "99d96c6666418b3331b2a227857791dc94cf5b0c511ce6acf9ebd9a4e8e9975e"
     },
     {
       "path": "tool-stack-build-ai-agency-today/index.html",
-      "bytes": 149852,
-      "sha256": "ecdd4a4fa4a35e4cfba1276f7aed146dde85a85c5721b5c33c7f9fc851338cef"
+      "bytes": 149851,
+      "sha256": "6e3b5f32b6e5e4db471150d2a81ceeaa9bb9cd087e11c1222d82ed358f2323b0"
     },
     {
       "path": "tools/index.html",
@@ -1823,23 +1823,23 @@
     },
     {
       "path": "validate-amazon-product-before-ordering-inventory/index.html",
-      "bytes": 170632,
-      "sha256": "4b9a5f59bcfd7b42d9ec595b50531a9bce0b43662e681f0bf87e70d0ea5042a8"
+      "bytes": 170633,
+      "sha256": "b63b55bb3631f1440b1c961d13e30d43e1cddf3c73b26a672dd8eb6df8260b38"
     },
     {
       "path": "verdent-ai-review-2026/index.html",
-      "bytes": 150390,
-      "sha256": "8e4692998c998759fe8747c0af9b2ffbe0d7cf4fe2300f42f139ebf9cf40fcea"
+      "bytes": 150391,
+      "sha256": "82477f7b9c14c1202dd238a7854588b7945ef6a0c60738776b1fa3d4c7375535"
     },
     {
       "path": "weekly-content-planner-ai-prompts-solopreneur/index.html",
       "bytes": 150701,
-      "sha256": "01e22590d66adb82d8087e855c1e286bd04cc028595a479fcefa942a3bd89053"
+      "sha256": "5185213937274a838d12c4c2a1592ce506aa84ac04930ea73c60a7ee0de19e66"
     },
     {
       "path": "why-i-stopped-using-zapier-and-what-replaced-it/index.html",
       "bytes": 149196,
-      "sha256": "72335786412f5cc0d07bbca7fc2bcaf59162faa0c36cd8a8deaa94b6cc6e1d79"
+      "sha256": "ce5f8e572740032b969d82cd53240ab12deef507bd377e0e89b2ef77de47b0f2"
     },
     {
       "path": "wp-content/mu-plugins/pg-customgpt/customgpt.css?ver=1790946670.css",
